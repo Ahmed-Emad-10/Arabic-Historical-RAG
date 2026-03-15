@@ -1,0 +1,11 @@
+mistralai
+chromadb
+langchain
+langchain-text-splitters
+sentence-transformers
+python-docx
+python-dotenv
+huggingface_hub
+langchain-google-genai
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
